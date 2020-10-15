@@ -2,7 +2,7 @@
 **Goal** 
 
 ## Features
-1.
+1. User Registration for this project
 2.
 
 ## Task
