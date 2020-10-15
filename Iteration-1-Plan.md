@@ -9,5 +9,5 @@ All task is recorded on [Project Board for Iteration 1](../projects/1).
 2. Travis-CI shows that build is passing. 
 
 ## Retrospective
-to be added.
+"F" due to no work before Oct 11. Django project is copy of KU polls. No urls. Ieration 1 plan is empty.
 
