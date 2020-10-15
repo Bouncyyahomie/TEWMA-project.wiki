@@ -1,9 +1,9 @@
 ## Iteration 2 Plan
-**Goal** 
+**Goal** to create the home page which has the calendar in center. 
 
 ## Features
 1. User Registration for this project
-2. 
+2. User can see which date has a meeting.
 
 ## Task
 All task is recorded on [Project Board for Iteration 2](../projects/2).
