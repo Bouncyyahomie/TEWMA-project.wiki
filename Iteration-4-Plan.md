@@ -5,6 +5,7 @@
 1. Create a profile for the user automatically, When the user creates an account.
 2. Improve some pages with CSS.
 3. Divide the tests, views, models into separate files.
+4. Do some remaining work.
 
 ## Task
 All task is recorded on [Project Board for Iteration 4](../projects/5).
