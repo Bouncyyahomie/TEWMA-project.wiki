@@ -1,11 +1,12 @@
 ## Iteration 4 Plan
-**Goal** When Users sign up successfully, create a profile for that user. Improve styling with CSS.
+**Goal** When Users sign up successfully, create a profile for that user. Improve styling with CSS. Searching bar can do some search.
 
 ## Features
 1. Create a profile for the user automatically, When the user creates an account.
 2. Improve some pages with CSS.
 3. Divide the tests, views, models into separate files.
-4. Do some remaining work.
+4. Searching bar can do some search. 
+5. Do some remaining work.
 
 ## Task
 All task is recorded on [Project Board for Iteration 4](../projects/5).
