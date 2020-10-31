@@ -4,7 +4,7 @@
 ## Features
 1. Create a profile for the user automatically, When the user creates an account.
 2. Improve some pages with CSS.
-3. Divide the tests, views, models into separate files.
+3. Divide the tests into separate files.
 4. Searching bar can do some search. 
 5. Do some remaining work.
 
