@@ -16,5 +16,13 @@ All task is recorded on [Project Board for Iteration 2](../projects/2).
 5. CSS styling work.
 
 ## Retrospective
-to be added.
-
+- What we have done?
+   - User authentication (register, login, logout)
+   - Add a navigation bar
+   - Has a home page.
+- What could be improved?
+   - We have **many** pull requests because we use long-lived branches. So we **should** use feature branches instead.
+   - We have to change some branch name.
+   - Some merge commits (self-resolved) doesn't have appropriate commit messages. So we should commit messages what we change (resolved) **before** merge.
+   - Some commits could be squashed together before publishing.
+   - Some commits could have **better** messages. 
