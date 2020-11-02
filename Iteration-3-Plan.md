@@ -20,4 +20,14 @@ All task is recorded on [Project Board for Iteration 3](../projects/3).
 5. CSS styling work.
 
 ## Retrospective
-to be added.
+- What we have done?
+   - User Profile page
+   - Create tests for User-Registration, Login-Logout, tests for home page.
+   - Create an Appointment meeting list page.
+   - Create an Appointment detail page
+- What could be improved?
+   - We have **many** pull requests because we use long-lived branches. So we **should** use feature branches instead.
+   - We have to change some branch name.
+   - Some merge commits (self-resolved) doesn't have appropriate commit messages. So we should commit messages what we change (resolved) **before** merge.
+   - Some commits could be squashed together before publishing.
+   - Some commits could have **better** messages. 
