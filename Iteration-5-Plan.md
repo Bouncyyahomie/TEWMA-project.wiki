@@ -1,5 +1,5 @@
 ## Iteration 5 Plan
-**Goal** Users can create an appointment.
+**Goal** The user can create his own appointment.
 
 ## Features
 1. make a model to handle users in one meeting.
