@@ -1,12 +1,9 @@
 ## Iteration 5 Plan
-**Goal** 
+**Goal** Users can create an appointment.
 
 ## Features
-1. 
-2. 
-3. 
-4. 
-5. 
+1. make a model to handle users in one meeting.
+2. create a user creative page (to create an appointment).
 
 ## Task
 All task is recorded on [Project Board for Iteration 5](../projects/6).
