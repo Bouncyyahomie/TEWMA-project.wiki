@@ -3,7 +3,7 @@
 
 ## Features
 1. make a model to handle users in one meeting.
-2. create a user creative page (to create an appointment).
+2. create a user creative page (for creating an appointment).
 
 ## Task
 All task is recorded on [Project Board for Iteration 5](../projects/6).
