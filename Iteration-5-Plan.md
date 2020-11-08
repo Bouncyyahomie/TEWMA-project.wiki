@@ -4,6 +4,7 @@
 ## Features
 1. make a model to handle users in one meeting.
 2. create a user creative page (for creating an appointment).
+3. create the unit test for the creative page. 
 
 ## Task
 All task is recorded on [Project Board for Iteration 5](../projects/6).
