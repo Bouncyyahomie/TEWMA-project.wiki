@@ -1,12 +1,16 @@
 ## Iteration 6 Plan
-**Goal** The user can create his own appointment.
+**Goal** Users can leave the appointment, User can see the participant in each appointment, Users can update their profile.
 
 ## Features
-1.
-2.
-3.
-4.
-5.
+1. Button to leave the appointment.
+2. Create a participant page for each appointment.
+3. User can update their profile.
+4. Create the unit test for the search bar.
+## Optional Features
+1. Improve the front-end on some pages.
+2. Notifications when near the time of the appointment.
+3. Users can add files on the creation page.
+4. Add sidebar on base.
 
 ## Task
 All task is recorded on [Project Board for Iteration 6](../projects/7).
