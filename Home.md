@@ -6,14 +6,14 @@ These hyperlinks contain detail about TewMa app.
 * [Vision Statement](wiki/Vision%20Statement)
 
 Iteration Plan
-  * [Iteration 1 Plan](wiki/Iteration%201%20Plan) 6 Oct - 12 Oct
+  * [Iteration 1 Plan](wiki/Iteration%201%20Plan) ( 6 Oct - 12 Oct )
 
-  * [Iteration 2 Plan](wiki/Iteration%202%20Plan) 13 Oct - 19 Oct
+  * [Iteration 2 Plan](wiki/Iteration%202%20Plan) ( 13 Oct - 19 Oct )
 
-  * [Iteration 3 Plan](wiki/Iteration%203%20Plan) 20 Oct - 27 Oct
+  * [Iteration 3 Plan](wiki/Iteration%203%20Plan) ( 20 Oct - 27 Oct )
 
-  * [Iteration 4 Plan](wiki/Iteration%204%20Plan) 28 Oct - 3 Nov
+  * [Iteration 4 Plan](wiki/Iteration%204%20Plan) ( 28 Oct - 3 Nov )
 
-  * [Iteration 5 Plan](wiki/Iteration%205%20Plan) 4 Nov - 10 Nov
+  * [Iteration 5 Plan](wiki/Iteration%205%20Plan) ( 4 Nov - 10 Nov )
 
-  * [Iteration 6 Plan](wiki/Iteration%206%20Plan) 11 Nov - 17 Nov
+  * [Iteration 6 Plan](wiki/Iteration%206%20Plan) ( 11 Nov - 17 Nov )
