@@ -21,3 +21,5 @@ All task is recorded on [Project Board for Iteration 6](../projects/7).
 3. All navigation links work correctly.
 4. All unit tests pass.
 5. CSS styling work.
+
+## Retrospective
