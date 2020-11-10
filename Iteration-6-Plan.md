@@ -11,6 +11,7 @@
 2. Notifications when near the time of the appointment.
 3. Users can add files on the creation page.
 4. Add sidebar on base.
+5. Add more detail to the user profile.
 
 ## Task
 All task is recorded on [Project Board for Iteration 6](../projects/7).
