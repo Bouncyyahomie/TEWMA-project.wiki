@@ -18,10 +18,14 @@ All task is recorded on [Project Board for Iteration 5](../projects/6).
 
 ## Retrospective
 What we have done?
+- Meeting creation page for users who wants to create meetings.
+- Unit tests for user creation and views.
+- Improve search feature(highlight and autocomplete).
+
 
 What could be improved?
 - Still using the long live branch!!!.
 - Don't resolve merge conflicts in PRs.
-- Don't merge from the mainline into a topic branch.
+- Don't merge from the main line into a topic branch.
 - Keep the commit history clean by git commands.
 
