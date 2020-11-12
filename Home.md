@@ -4,6 +4,8 @@ These hyperlinks contain detail about TewMa app.
 
 * [Requirements](wiki/Requirements)
 * [Vision Statement](wiki/Vision%20Statement)
+* [Checklist](wiki/Checklist)
+* [Procedure](wiki/Procedure)
 
 Iteration Plan
   * [Iteration 1 Plan](wiki/Iteration%201%20Plan) ( 6 Oct - 12 Oct )
