@@ -24,3 +24,4 @@ All task is recorded on [Project Board for Iteration 6](../projects/7).
 5. CSS styling work.
 
 ## Retrospective
+to be added.
