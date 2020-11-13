@@ -1,1 +1,10 @@
 ## Checklist for TewMA-project
+
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
