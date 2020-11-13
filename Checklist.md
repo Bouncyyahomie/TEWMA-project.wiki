@@ -1,10 +1,25 @@
 ## Checklist for TewMA-project
 
+### Project
+- [ ] Does requirement.txt have every required library. 
 - [ ] Installed every required library in requirement.txt.
-- [ ] Code is refactored.
+- [ ] Does README.md has a get-start for initializing the project.
+- [ ] Does README.md has project documents.
+
+### Code Formatting
+- [ ] 4 spacing for python.
+- [ ] Using snake case for variables.
+- [ ] Using Pascal case for class name.
+
+### Architecture
+- [ ] Files should be placed in Django format.
+
+### Coding best practices
+- [ ] No hard coding.
+- [ ] Don't use multiple if- else. 
 - [ ] Every pages can render without errors.
 - [ ] Code is readable.
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+
+### Performance
+- [ ] Every page can render without errors.
+- [ ] CSS styled work.
