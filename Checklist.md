@@ -3,8 +3,8 @@
 ### Project
 - [ ] Does requirement.txt have every required library. 
 - [ ] Installed every required library in requirement.txt.
-- [ ] Does README.md has a get-start for initializing the project.
-- [ ] Does README.md has project documents.
+- [ ] Does README.md has a get-start for initializing the project ?.
+- [ ] Does README.md has project documents ?.
 
 ### Code Formatting
 - [ ] 4 spacing for python.
@@ -23,3 +23,4 @@
 ### Performance
 - [ ] Every page can render without errors.
 - [ ] CSS styled work.
+- [ ] All tests run pass.
