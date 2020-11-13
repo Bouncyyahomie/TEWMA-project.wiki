@@ -1,3 +1,9 @@
+### Precondition
+- code review
+### review
+### after review
+### exit condition
+
 ## Checklist for TewMA-project
 
 ### Project
