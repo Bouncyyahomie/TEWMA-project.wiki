@@ -21,11 +21,11 @@
 ### Coding best practices
 - [ ] No hard coding.
 - [ ] Don't use multiple if- else. 
-- [ ] Every pages can render without errors.
 - [ ] Code is readable.
 - [ ] Functionality.
+- [ ] Don't hvae duplicate codes.
 
 ### Performance
-- [ ] Every page can render without errors.
+- [ ] Every pageห can render without errors.
 - [ ] CSS styled work.
 - [ ] All tests run pass.
