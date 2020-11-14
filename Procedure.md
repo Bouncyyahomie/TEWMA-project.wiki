@@ -1,5 +1,17 @@
-The procedure should have these sections, and may have other sections:
-Precondtions (aka “Entry Conditions”), what to do before review
-Performing the review
-After the review - what follow-up or later work is required?
-Closure or “Exit Conditions”
+## Procedure
+### Precondition
+- code review checklist.
+- code review script.
+- recoding logs
+### during review
+- follow the code review checklist.
+- check if the condition passes.
+- complete a separate checklist if there're multiple procedures.
+### after review
+-
+-
+-
+### exit conditions
+- 
+- 
+- 
