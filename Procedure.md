@@ -12,6 +12,6 @@
 -
 -
 ### exit conditions
-- 
-- 
+- checked all in the checklist.
+- complete logs
 - 
