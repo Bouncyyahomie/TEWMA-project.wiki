@@ -19,3 +19,5 @@ Iteration Plan
   * [Iteration 5 Plan](wiki/Iteration%205%20Plan) ( 4 Nov - 10 Nov )
 
   * [Iteration 6 Plan](wiki/Iteration%206%20Plan) ( 11 Nov - 17 Nov )
+
+  * [Iteration 7 Plan](wiki/Iteration%207%20Plan) ( 18 Nov - 23 Nov )
