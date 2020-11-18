@@ -1,11 +1,14 @@
 ## Iteration 7 Plan
-**Goal** 
+**Goal** Delete the meeting when it ends, The user creates the meeting he will has the permission to delete the meeting. Has sidebar bar. Has landing page. Deploy the web application.
 
 ## Features
-1. 
-2. 
-3. 
-4. 
+1. Delete the meeting when the day is the end date.
+2. When the user creates a meeting that user has permission to delete that meeting.
+3. Add a sidebar on `base.html`.
+4. Create the landing page to show the sign-in form.
+5. Deploy the web application on cloud services.
+6. **Optional** Notifications when near the time of the appointment.
+7. **Optional** Improve the front-end on some pages.
 
 ## Task
 All task is recorded on [Project Board for Iteration 7](../projects/8).
