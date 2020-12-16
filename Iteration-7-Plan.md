@@ -7,8 +7,10 @@
 3. Add a sidebar on `base.html`.
 4. Create the landing page to show the sign-in form.
 5. Deploy the web application on cloud services.
-6. **Optional** Notifications when near the time of the appointment.
-7. **Optional** Improve the front-end on some pages.
+6. Use Amazon S3 for file uploads.
+7. Fix some suggestion bug
+8. **Optional** Notifications when near the time of the appointment.
+9. **Optional** Improve the front-end on some pages.
 
 ## Task
 All task is recorded on [Project Board for Iteration 7](../projects/8).
@@ -21,4 +23,12 @@ All task is recorded on [Project Board for Iteration 7](../projects/8).
 5. CSS styling work.
 
 ## Retrospective
-to be added.
+What we have done?
+
+- Deployed the web app (Heroku).
+- Permission for the meeting host to delete meeting, remove a user from the meeting.
+- Has a slide bar.
+- Not show ending meeting instead delete.
+
+What could be improved?
+- Config database.
