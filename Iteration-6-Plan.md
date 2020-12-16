@@ -24,4 +24,12 @@ All task is recorded on [Project Board for Iteration 6](../projects/7).
 5. CSS styling work.
 
 ## Retrospective
-to be added.
+What we have done?
+- Leave button to leave from the meeting.
+- Unit testing.
+- Edit profile page.
+
+What could be improved?
+- We should only do that when you need a merged feature from the mainline in the topic branch.
+- We should use feature branch
+- Keep the commit history clean by git commands.
