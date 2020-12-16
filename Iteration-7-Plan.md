@@ -28,6 +28,8 @@ What we have done?
 - Deployed the web app (Heroku).
 - Permission for the meeting host to delete meeting, remove a user from the meeting.
 - Has a slide bar.
+- Subscription page (list of meeting that the user has joined).
+- My meeting page (list of meeting that the user is owner).
 - Not show ending meeting instead delete.
 
 What could be improved?
